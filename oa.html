@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Ayaw Na 😭</title>
+    <style>
+        body {
+            margin: 0;
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background: linear-gradient(135deg, #ffecd2, #fcb69f);
+            font-family: 'Comic Sans MS', cursive, sans-serif;
+            overflow: hidden;
+        }
+
+        .container {
+            display: flex;
+            align-items: center;
+            gap: 40px;
+        }
+
+        .text {
+            font-size: 3rem;
+            font-weight: bold;
+            text-align: center;
+            animation: shake 0.4s infinite;
+        }
+
+        .emoji {
+            font-size: 4rem;
+            animation: bounce 1s infinite;
+        }
+
+        .emoji.right {
+            animation-delay: 0.5s;
+        }
+
+        @keyframes shake {
+            0% { transform: rotate(0deg); }
+            25% { transform: rotate(2deg); }
+            50% { transform: rotate(-2deg); }
+            75% { transform: rotate(2deg); }
+            100% { transform: rotate(0deg); }
+        }
+
+        @keyframes bounce {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-30px); }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <div class="emoji">😭💀</div>
+
+        <div class="text">
+            Ayaw na pag e no e
+        </div>
+
+        <div class="emoji right">😂🤡</div>
+    </div>
+
+</body>
+</html>
